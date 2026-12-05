@@ -20,7 +20,7 @@ As of December 2026, the verified Dominion Funding discount code is PFD5PC — 5
 ## Latest Dominion Funding deal: Black Friday 40% Off Evaluations + Free Account
 
 - Published: 2026-11-05
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 40% off
 - Event: Black Friday
 - Scope: All Evaluations, Every Program, Every Platform
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Dominion Funding deal?**
 
-**Black Friday 40% Off Evaluations + Free Account** — published 2026-11-05. Offer ends: Limited time. The offer is 40% off.
+**Black Friday 40% Off Evaluations + Free Account** — published 2026-11-05. Offer ends: Ended. The offer is 40% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **23**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-05 | Dominion Funding: Black Friday 40% Off Evaluations + Free Account | 40% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/) |
+| 2026-11-05 | Dominion Funding: Black Friday 40% Off Evaluations + Free Account | 40% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/) |
 | 2026-10-16 | Dominion Funding: 20% Off Evaluation Account Purchase Costs | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-20-off-all-accounts/) |
 | 2026-10-06 | Dominion Funding: 30% Off All Accounts During Platform Launch | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-30-off-all-accounts-launch/) |
 | 2026-09-21 | Dominion Funding: 30% Off Evaluation Accounts | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-30-off-evaluations/) |
