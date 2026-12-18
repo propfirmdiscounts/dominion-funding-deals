@@ -2,7 +2,7 @@
 
 As of December 2026, the verified Dominion Funding discount code is PFD5PC — 5% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday 40% Off Evaluations + Free Account".
 
-> Join our proprietary trading firm and accelerate your trading career. We offer funding, professional challenges, and growth opportunities for traders worldwide. Forex, Commodities and Metals.
+> Dominion Funding is presented here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Its 1-Step Lite, Standard and Swing models, 2-Step Standard and Swing evaluations and Instant accounts span forex, metals, indices, commodities and crypto, with profit target, drawdown, leverage, consistency and payout rules listed for each plan before traders commit an entry fee. Current deals and discount codes are listed on the separate Dominion Funding deals page.
 >
 > — Dominion Funding, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/dominionfunding.trade)
 
