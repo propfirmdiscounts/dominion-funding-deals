@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13926,
+    "title": "25% Off Accounts Plus Free Second Account",
+    "offer_type": "coupon",
+    "discount_value": "25%",
+    "scope": [
+      "Every Account, 1-Step Lite, 2-Step Standard, Instant"
+    ],
+    "date_published": "2026-12-19",
+    "date_exp": "Limited time",
+    "event": "New Year's Eve",
+    "last_verified": "2026-12-19",
+    "post_url": "https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/",
+    "prop_firm": "Dominion Funding",
+    "prop_firm_slug": "dominion-funding",
+    "standing_code": "PFD5PC",
+    "standing_discount": "5%",
+    "activation_link": "https://propfirmdiscount.com/go/dominionfunding",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/dominion-funding/"
+  },
+  {
     "deal_id": 13161,
     "title": "Black Friday 40% Off Evaluations + Free Account",
     "offer_type": "coupon",
