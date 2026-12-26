@@ -53,7 +53,7 @@ Total deals tracked: **26**
 |---|---|---|---|---|---|
 | 2026-12-22 | Dominion Funding: Christmas 25% Off Instant, 1-Step, 2-Step | 25% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/) |
 | 2026-12-19 | Dominion Funding: 25% Off Accounts Plus Free Second Account | 25% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/) |
-| 2026-12-18 | Dominion Funding: Sunday Draw, 6 Free Evaluations | 6 Free Evaluations | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-sunday-draw-6-free-evaluations/) |
+| 2026-12-18 | Dominion Funding: Sunday Draw, 6 Free Evaluations | 6 Free Evaluations | Ended | — | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-sunday-draw-6-free-evaluations/) |
 | 2026-11-05 | Dominion Funding: Black Friday 40% Off Evaluations + Free Account | 40% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/) |
 | 2026-10-16 | Dominion Funding: 20% Off Evaluation Account Purchase Costs | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-20-off-all-accounts/) |
 | 2026-10-06 | Dominion Funding: 30% Off All Accounts During Platform Launch | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-30-off-all-accounts-launch/) |
