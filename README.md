@@ -1,6 +1,6 @@
 # Dominion Funding Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Dominion Funding discount code is PFD5PC — 5% OFF, which can be applied on the checkout page anytime. The newest is "Christmas 25% Off Instant, 1-Step, 2-Step".
+As of January 2027, the verified Dominion Funding discount code is PFD5PC — 5% OFF, which can be applied on the checkout page anytime. The newest is "Christmas 25% Off Instant, 1-Step, 2-Step".
 
 > Join our proprietary trading firm and accelerate your trading career. We offer funding, professional challenges, and growth opportunities for traders worldwide. Forex, Commodities and Metals.
 >
